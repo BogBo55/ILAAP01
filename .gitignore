@@ -1,0 +1,17 @@
+*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.synctex.gz
+texput.log
+_auto/
+build/
+out/
+.DS_Store
+Thumbs.db
+

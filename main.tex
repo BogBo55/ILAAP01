@@ -1,0 +1,206 @@
+\documentclass[12pt,a4paper]{report}
+
+% --- Pakiety ---
+\usepackage[polish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{csquotes}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage[backend=biber]{biblatex}
+\addbibresource{bibliografia.bib}
+
+% Dane dokumentu 
+\title{Druk 3D w inżynierii}
+\author{Bogusław Borkowski} 
+\date{\today}
+
+% Nagłówki
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark}
+\fancyhead[R]{Bogusław Borkowski} 
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+	
+	% Strona tytułowa
+	\maketitle
+	
+	% Streszczenie
+	\begin{abstract}
+		Celem niniejszego dokumentu jest przedstawienie podstaw druku 3D
+		oraz wybranych zastosowań tej technologii w inżynierii.
+		Omówione zostały najpopularniejsze techniki przyrostowego
+		wytwarzania, zalety i ograniczenia metody, a także przykłady
+		praktycznych zastosowań w przemyśle i edukacji.
+	\end{abstract}
+	
+	% Spis treści
+	\tableofcontents
+	\newpage
+	
+	% ===Rozdział 1===
+	\chapter{Wprowadzenie do druku 3D}
+	
+	Druk 3D, nazywany także wytwarzaniem przyrostowym, polega na
+	budowaniu obiektu warstwa po warstwie na podstawie modelu
+	trójwymiarowego. W przeciwieństwie do obróbki ubytkowej, gdzie
+	materiał jest usuwany, w druku 3D materiał jest dodawany tylko
+	tam, gdzie jest potrzebny\cite{gibson2015}.
+	
+	Technologia ta w ostatnich latach stała się znacznie bardziej
+	dostępna dzięki spadkowi cen drukarek oraz rozwojowi otwartych
+	rozwiązań sprzętowych i programistycznych. Obecnie druk 3D
+	wykorzystywany jest zarówno przez hobbystów, jak i w
+	profesjonalnych zastosowaniach inżynierskich.
+	
+	\section{Zalety druku 3D}
+	
+	Do podstawowych zalet druku 3D można zaliczyć:
+	
+	\begin{itemize}
+		\item możliwość wytwarzania skomplikowanych geometrii,
+		\item szybkie prototypowanie i iterację projektu,
+		\item ograniczenie ilości odpadów materiałowych,
+		\item możliwość indywidualizacji produktu.
+	\end{itemize}
+	
+	\section{Podstawowy przebieg procesu}
+	
+	Typowy proces przygotowania i wykonania wydruku 3D można opisać
+	następującymi krokami:
+	
+	\begin{enumerate}
+		\item Utworzenie modelu 3D w programie CAD lub pobranie gotowego
+		modelu z repozytorium.
+		\item Eksportowanie modelu do formatu obsługiwanego przez
+		oprogramowanie drukarki (najczęściej \texttt{.stl}).
+		\item Podział modelu na warstwy (tzw. \emph{slicing}) oraz
+		ustawienie parametrów druku.
+		\item Wydruk właściwy, podczas którego kolejne warstwy są
+		nakładane na siebie.
+		\item Obróbka końcowa, np. usunięcie podpór lub szlifowanie.
+	\end{enumerate}
+	
+	% ===Rozdział 2===
+	\chapter{Wybrane technologie druku 3D}
+	
+	Istnieje wiele technologii druku 3D różniących się sposobem
+	nakładania materiału, rodzajem stosowanych surowców oraz
+	zastosowaniami\cite{gebhardt2012}. Wśród najpopularniejszych
+	technik wyróżnia się między innymi FDM, SLA oraz SLS.
+	
+	\section{Technologia FDM}
+	
+	FDM (ang. Fused Deposition Modeling) jest jedną z najczęściej
+	spotykanych technik w drukarkach biurkowych. Materiał w postaci
+	filamentu jest topiony w głowicy i nakładany warstwami na stół
+	roboczy. Rozwiązanie to jest stosunkowo tanie, lecz wymaga
+	odpowiedniego doboru parametrów, aby uniknąć deformacji
+	wydruku.
+	
+	\section{Technologia SLA}
+	
+	W technologii SLA (ang. Stereolithography) wykorzystuje się żywicę
+	utwardzaną światłem lasera lub projektora. Pozwala ona uzyskać
+	bardzo wysoką dokładność wymiarową oraz gładką powierzchnię
+	detali, jednak wiąże się z wyższymi kosztami materiałów
+	i koniecznością bezpiecznej obsługi żywic.
+	
+	\section{Technologia SLS}
+	
+	SLS (ang. Selective Laser Sintering) polega na spiekaniu proszku
+	polimerowego lub metalowego za pomocą wiązki lasera.
+	Technologia ta umożliwia wytwarzanie wytrzymałych części o
+	złożonej geometrii i jest powszechnie stosowana w przemyśle
+	lotniczym oraz motoryzacyjnym\cite{lipson2013}.
+	
+	\section{Porównanie technologii}
+	
+	Poniższa tabela przedstawia przykładowe porównanie trzech wybranych
+	technik druku 3D.
+	
+	\begin{table}[h]
+		\centering
+		\begin{tabular}{lccc}
+			\toprule
+			Technologia & Koszt sprzętu & Dokładność & Typowe zastosowanie \\
+			\midrule
+			FDM & niski  & średnia & prototypy, modele edukacyjne \\
+			SLA & średni & wysoka & modele pokazowe, stomatologia \\
+			SLS & wysoki & wysoka & części funkcjonalne, przemysł \\
+			\bottomrule
+		\end{tabular}
+		\caption{Porównanie wybranych technologii druku 3D}
+		\label{tab:porownanie}
+	\end{table}
+	
+	% ===Rozdział 3===
+	\chapter{Zastosowania druku 3D w inżynierii}
+	
+	Druk 3D znajduje liczne zastosowania w różnych dziedzinach
+	inżynierii. Umożliwia szybkie tworzenie prototypów elementów
+	mechanicznych, obudów urządzeń elektronicznych, a także
+	narzędzi pomocniczych na liniach produkcyjnych.
+	
+	\section{Prototypowanie}
+	
+	Inżynierowie mogą w krótkim czasie zweryfikować założenia
+	konstrukcyjne, drukując fizyczne modele projektowanych części.
+	Zmniejsza to ryzyko kosztownych błędów na późniejszych etapach
+	produkcji.
+	
+	\section{Produkcja małoseryjna}
+	
+	W przypadku krótkich serii produkcyjnych druk 3D bywa tańszy
+	niż wykonanie form wtryskowych czy dedykowanych narzędzi.
+	Pozwala to na personalizację produktów oraz szybkie reagowanie
+	na potrzeby klienta.
+	
+	\section{Ilustracja przykładowego modelu}
+	
+	Na rysunku \ref{fig:model3d} przedstawiono przykładowy model
+	mechaniczny wydrukowany metodą FDM. Ilustracja może
+	pochodzić z własnego projektu lub z otwartego repozytorium
+	modeli 3D.
+	
+	\begin{figure}[h]
+		\centering
+		\includegraphics[width=0.6\textwidth]{img/model3d.png}
+		\caption{Przykładowy model wydrukowany w technologii FDM}
+		\label{fig:model3d}
+	\end{figure}
+	
+	% ===Rozdział 4===
+	\chapter{Wnioski}
+	
+	Druk 3D jest ważnym narzędziem wspierającym współczesną
+	inżynierię. Umożliwia szybkie prototypowanie, ogranicza ilość
+	odpadów oraz otwiera drogę do tworzenia konstrukcji o złożonych
+	kształtach. Jednocześnie wymaga świadomego doboru technologii
+	i materiałów odpowiednich do danego zastosowania.
+	
+	Do przygotowania niniejszego dokumentu wykorzystano klasę
+	\texttt{report}. Wybrano ją, ponieważ pozwala na przejrzysty podział
+	treści na rozdziały, jest prostsza w użyciu niż klasa
+	\texttt{book} i w pełni wystarczająca dla dokumentów o
+	objętości kilku rozdziałów.
+	
+	Projekt był rozwijany w repozytorium systemu kontroli wersji
+	Git, dostępnym pod przykładowym adresem:
+	\url{https://github.com/jankowalski/projekt-latex}.
+	W repozytorium przechowywane są pliki źródłowe \LaTeX, plik
+	bibliografii oraz ilustracje. Pliki tymczasowe oraz wynikowy
+	PDF zostały wykluczone z wersjonowania przy pomocy pliku
+	\texttt{.gitignore}.
+	
+	% Bibliografia
+	\printbibliography
+	
+\end{document}
